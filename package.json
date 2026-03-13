@@ -1,0 +1,28 @@
+{
+  "name": "rabbitmq_project_mini",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000R\u0000a\u0000b\u0000b\u0000i\u0000t\u0000M\u0000q\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ajaymaroju111/RabbitMq.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/ajaymaroju111/RabbitMq/issues"
+  },
+  "homepage": "https://github.com/ajaymaroju111/RabbitMq#readme",
+  "dependencies": {
+    "amqplib": "^0.10.9",
+    "nodemon": "^3.1.14"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.8"
+  }
+}
